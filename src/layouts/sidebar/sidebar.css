@@ -1,0 +1,28 @@
+Adjust vertical spacing between menu items .ant-menu-item {
+    height: 42px !important;
+    line-height: 42px !important;
+    margin: 4px 0 !important;
+    padding: 0 16px !important;
+}
+
+/* Make icons larger */
+.ant-menu-item .anticon {
+    font-size: 18px !important;
+    margin-right: 12px !important;
+}
+
+/* Improve selected item visibility */
+.ant-menu-item-selected {
+    background-color: #1677ff !important;
+}
+
+/* Add spacing between items */
+.ant-menu-item + .ant-menu-item {
+    margin-top: 4px !important;
+}
+
+/* Adjust font size and weight for menu items */
+.ant-menu-item .ant-menu-title-content {
+    font-size: 14px;
+    font-weight: 600;
+}
